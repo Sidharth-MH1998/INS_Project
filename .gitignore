@@ -1,0 +1,10 @@
+# Raw and edited experimental data
+/13695937/
+
+# macOS metadata
+.DS_Store
+__MACOSX/
+._*
+
+# Jupyter autosaves
+.ipynb_checkpoints/
